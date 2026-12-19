@@ -25,8 +25,11 @@ While my day-to-day work primarily resides in [private repositories on GitLab](h
 
 Here are some noteworthy projects I've been working on:
 
+- [Strand](https://github.com/codypotter/strand): A CLI that puts Git worktrees from multiple repositories into one feature folder so I can work on and review the whole change together.
+- [templ-cmdk](https://github.com/codypotter/templ-cmdk): A command palette for Go's templ.
+- [create-templ-app](https://github.com/codypotter/create-templ-app): A starter for server-rendered Go apps using templ, htmx, Tailwind CSS, and Alpine.js.
 - [Planning Poker Web App](https://github.com/alchemical-cantrips/planning-poker): A full stack planning poker app that uses an Angular frontend, and an AWS API Gateway + Node Lambdas for the backend, and a DynamoDB for persistence.
-- [loficode blog](https://github.com/codypotter/lofi-code): My blog, built with Angular CLI, AWS API Gateway, AWS Lambda, Google Firebase, and FireCMS.
+- [loficode blog](https://github.com/codypotter/lofi-code): My blog, built with Go, templ, and htmx. Static pages are served through S3 and CloudFront, with AWS Lambda and API Gateway for interactive features.
 - [XCode Coverage Utility](https://github.com/codypotter/coverage-dashboard): A code coverage analyzer for your iOS project.
 - [Itty Bitty Social](https://github.com/codypotter/itty-bitty-social): A very minimal backend example of how to set up your social networking backend in Go. This was used as an example in [this blog post](https://loficode.com/posts/go-layered-architecture).
 - [Itty Bitty IRC](https://github.com/codypotter/itty-bitty-irc): This was a student project written in node.js to implment a minimal client and server application based on the IRC protocol.
@@ -53,6 +56,6 @@ Here are some noteworthy projects I've been working on:
 Feel free to connect with me on:
 
 - [LinkedIn](https://www.linkedin.com/in/cody-potter-a4b0b7106/)
-- [Email](mailto:me@codypotter.com.com)
+- [Email](mailto:me@codypotter.com)
 
 I'm always open to collaboration and discussing exciting opportunities!
